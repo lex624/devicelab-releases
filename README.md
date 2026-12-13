@@ -11,6 +11,12 @@ casting.
 **Downloads are on the [Releases](../../releases) page.** This repository holds
 only the published APKs; the source is not public.
 
+## Latest release
+
+[Download DeviceLab 2.85](https://github.com/lex624/devicelab-releases/releases/download/v2.85/DeviceLab-2.85.apk)
+
+2.85 includes the Fprime HLS playback fix, extensionless video detection, emulator exit and relaunch improvements, a live performance monitor and updated PC streaming controls. Update the Android / Fire TV receiver too for the HLS playback fix. PC controls require a configured companion service and status key. Frozen-emulator recovery still needs verification against a real freeze.
+
 ## Install
 
 1. On your phone, download the latest `DeviceLab-x.y.apk` from Releases and
